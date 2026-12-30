@@ -349,6 +349,14 @@ const TOOLS = [
 
   // ── API & Testing ──
   {
+    name: 'Prism',
+    description: 'Compare JSON translations for missing placeholders and test whether larger text clips button labels.',
+    url: 'https://thamaraiselvans2005.github.io/prism/',
+    category: 'api-testing',
+    tags: ['Open Source', 'i18n', 'Accessibility'],
+    emoji: '🔎'
+  },
+  {
     name: 'Postman',
     description: 'Comprehensive API platform for building, testing, and documenting APIs.',
     url: 'https://www.postman.com/',
